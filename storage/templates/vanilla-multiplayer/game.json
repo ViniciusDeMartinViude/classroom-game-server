@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "slug": "examples-star-catch",
+  "name": "Star Catch",
+  "description": "A simple two-to-four player game where everyone moves around collecting stars before the timer runs out.",
+  "version": "1.0.0",
+  "entryPoint": "index.html",
+  "maximumPlayers": 4,
+  "minimumPlayers": 2,
+  "multiplayer": true,
+  "leaderboard": true,
+  "sdkVersion": "1"
+}

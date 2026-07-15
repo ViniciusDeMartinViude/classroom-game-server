@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Star Catch</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Star Catch</h1>
+      <div id="status">Not connected</div>
+    </header>
+
+    <section id="lobby">
+      <label>
+        Your name
+        <input id="playerName" maxlength="24" placeholder="Player 1" />
+      </label>
+      <div class="row">
+        <button id="createBtn">Create Room</button>
+        <input id="roomCodeInput" maxlength="6" placeholder="ROOM CODE" style="text-transform:uppercase" />
+        <button id="joinBtn">Join Room</button>
+      </div>
+      <p id="roomInfo"></p>
+    </section>
+
+    <canvas id="board" width="600" height="400"></canvas>
+
+    <section id="scoreboard"></section>
+    <section id="leaderboard">
+      <h2>Leaderboard</h2>
+      <ol id="leaderboardList"></ol>
+    </section>
+  </div>
+
+  <script src="/sdk/classroom-multiplayer.js"></script>
+  <script src="src/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "slug": "team00-my-game",
+  "name": "My Game",
+  "description": "A short description of your game.",
+  "version": "1.0.0",
+  "entryPoint": "index.html",
+  "maximumPlayers": 4,
+  "minimumPlayers": 1,
+  "multiplayer": true,
+  "leaderboard": true,
+  "sdkVersion": "1"
+}

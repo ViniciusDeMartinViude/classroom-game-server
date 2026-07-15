@@ -1,0 +1,16 @@
+{
+  "name": "my-classroom-game",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "classroom:info": "node classroom-cli.mjs info",
+    "classroom:validate": "node classroom-cli.mjs validate",
+    "classroom:publish": "node classroom-cli.mjs publish"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>My Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, sans-serif; background: #10131a; color: #f2f4f8; margin: 0; padding: 16px; }
+    canvas { background: #0d1117; border-radius: 8px; border: 1px solid #2a3040; max-width: 100%; }
+    input, button { font-size: 1rem; padding: 6px 10px; border-radius: 6px; border: 1px solid #3a4256; }
+    button { background: #4c6ef5; color: white; border: none; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>My Game</h1>
+  <div id="status">Not connected</div>
+  <p>
+    <label>Name <input id="playerName" value="Player 1" /></label>
+    <button id="createBtn">Create Room</button>
+    <input id="roomCodeInput" placeholder="ROOM CODE" style="text-transform:uppercase" />
+    <button id="joinBtn">Join Room</button>
+  </p>
+  <canvas id="board" width="480" height="320"></canvas>
+
+  <script src="/sdk/classroom-multiplayer.js"></script>
+  <script src="src/game.js"></script>
+</body>
+</html>

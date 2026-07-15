@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "slug": "examples-orbit-racers",
+  "name": "Orbit Racers",
+  "description": "A four-player top-down collector race built with Phaser and the Classroom Multiplayer SDK.",
+  "version": "1.0.0",
+  "entryPoint": "index.html",
+  "maximumPlayers": 4,
+  "minimumPlayers": 1,
+  "multiplayer": true,
+  "leaderboard": true,
+  "sdkVersion": "1"
+}

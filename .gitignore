@@ -1,0 +1,26 @@
+node_modules/
+dist/
+*.log
+
+# Runtime storage & secrets
+storage/*.db
+storage/*.db-journal
+storage/*.db-wal
+storage/*.db-shm
+storage/games/*
+storage/uploads/*
+storage/backups/*
+!storage/games/.gitkeep
+!storage/uploads/.gitkeep
+!storage/backups/.gitkeep
+.env
+config/local.json
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+coverage/
+tests/tmp/
